@@ -1,10 +1,9 @@
-import  "dotenv/config"
-
+import  "dotenv/config";
 export default {
     schema: "./db/schema.js",
     out: "./drizzle",
     dialect: "postgresql",
-    dbCrendeails: {
+    dbCredentials: {
         url: process.env.DATABASE_URL,
     },
 }
